@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.usinnau.rest",
+        "sha256_cert_fingerprints": ["FE:24:42:F3:5A:A3:0D:87:4F:5D:A0:D9:AF:2C:11:AB:5D:AB:03:59:EC:51:86:62:F4:9F:F8:88:E0:C7:8A:20"]
+      }
+    }]
